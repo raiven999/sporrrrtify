@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.spotify{
+    width: 100%;
+    height: 150vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+.spotify img{
+    width: 70px;
+    height: 70px;
+    background-color: white;
+    border-radius: 50%;
+}
+h1{
+    font-size: 48px;
+    font-weight: 800;
+    color: white;
+}
+.mail{
+    display: flex;
+    flex-direction: column;
+}
+.mail span{
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+.mail input{
+    width: 350px;
+    height: 50px;
+    background-color: black;
+    padding: 10px;
+    color: white;
+}
+.cont{
+    width: 350px;
+    height: 50px;
+    background-color: green;
+    border-radius: 20px;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    font-size: 16px;
+}
+.conts{
+    display: flex;
+    flex-direction: column;
+}
+.conts a{
+    width: 350px;
+    height: 50px;
+    border: 1px solid white;
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: 400;
+}
+.conts a:hover{
+    
+}
+.dont{
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    text-align: center;
+}
+.dont span{
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}
+.dont a{
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+p{
+    margin-top: 40px;
+    font-size: 12px;
+    font-weight: 400;
+    color: white;
+    max-width: 300px;
+}
+p a{
+    text-decoration: none;
+    color: white;
+}
+p a:hover{
+    color: green;
+}

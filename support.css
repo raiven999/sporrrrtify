@@ -1,0 +1,306 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    height: 10vh;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    padding-left: 30px;
+    padding-right: 30px;
+    position: fixed;
+}
+header a{
+    color: white;
+}
+.head-left{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.head-left img{
+    width: 140px;
+}
+.head-left a{
+    text-decoration: none;
+}
+.aaa span a{
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    position: relative;
+}
+.aab{
+    position: absolute;
+    top: 60px;
+    border: 1px solid white;
+    width: 420px;
+    line-height: 1.5;
+    height: 250px;
+    visibility: hidden;
+    opacity: 0.0;
+}
+.aaa span a:hover aab{
+    visibility: visible;
+    opacity: 1.0;
+}
+.hll{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+}
+.head-right{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.head-right a{
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+}
+.head-right span{
+    width: 120px;
+    height: 40px;
+    background-color: green;
+    text-align: center;
+    border-radius: 21px;
+    padding-top: 10px;
+}
+main{
+    width: 100%;
+    height: 240vh;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-top: 70px;
+}
+.main1 h1{
+    font-size: 48px;
+    font-weight: 700;
+}
+form{
+    width: 550px;
+    height: 120px;
+    border: 1px solid white;
+    border-radius: 20px;
+    margin-left: 400px;
+    margin-top: 30px;
+}
+form input{
+    color: white;
+    background-color: black;
+    border: 1px solid black;
+    margin-top: 10px;
+    margin-right: 300px;
+}
+
+.browse{
+    max-width: 780px; 
+    margin: 44px auto 0; 
+    font-family: Arial, sans-serif; 
+}
+  .browse h2{
+    font-size: 20px; 
+    font-weight: 800; 
+    margin-bottom: 8px; 
+    color: #fff;
+    text-align: left;
+}
+  details{
+    border-bottom: 1px solid #2a2a2a; 
+}
+  details:first-of-type{ 
+    border-top: 1px solid #2a2a2a; 
+}
+ 
+  summary{
+    list-style: none;
+    display: flex; 
+    align-items: center; 
+    gap: 14px;
+    padding: 22px 0; 
+    font-size: 15px; 
+    font-weight: 600;
+    color: #fff; 
+    cursor: pointer;
+  }
+  summary::-webkit-details-marker{ 
+    display: none; 
+}
+ 
+  summary .icon{ 
+    color: #1ed760; 
+    width: 32px; 
+    text-align: center; 
+}
+  summary .chev{ 
+    margin-left: auto; 
+    color: #b3b3b3; 
+    transition: .3s; }
+  details[open] summary .chev{ 
+    transform: rotate(180deg); 
+}
+ 
+  details ul{ 
+    list-style: none; 
+    padding: 0 0 18px 36px; 
+    margin: 0; 
+}
+  details li{ 
+    padding: 9px 0; 
+}
+  details a{ 
+    color: #b3b3b3; 
+    font-size: 14px; 
+    text-decoration: none; 
+    display: flex; 
+    justify-content: space-between; 
+}
+  details a:hover{ 
+    color: #1ed760; 
+}
+
+.mmm{
+    width: 100%;
+    height: 60vh;
+    background-color: #2a2a2a;
+}
+.main3{
+    max-width: 750px;
+    margin: auto;
+    background-color: rgb(41, 41, 41);
+    padding-top: 50px;
+}
+.main3 h2{
+    font-size: 24px;
+    font-weight: 700;
+    text-align: start;
+    margin-bottom: 40px;
+}
+.main3 a{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+    margin-top: 25px;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.visit{
+    width: 100%;
+    height: 40vh;
+    background-color: rgb(18, 18, 18);
+    text-align: center;
+    padding-top: 40px;
+}
+.visit h2{
+    font-size: 48px;
+    font-weight: 700;
+}
+.visit p{
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 30px;
+}
+.go{
+   width: 120px;
+   height: 40px;
+   background-color: #1ed760;
+   text-align: center;
+}
+
+footer{
+    width: 100%;
+    height: 50vh;
+    background-color: black;
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-around;
+    color: white;
+}
+.f-logo{
+    width: 120px;
+    height: 80px;
+}
+.f-cont{
+    display: flex;
+    gap: 45px;
+    line-height: 2.2;
+}
+li{
+    list-style: none;
+}
+.f-cont a{
+    color: white;
+    text-decoration: none;
+}
+.f-cont a li:hover{
+    color: green;
+}
+.f-icon{
+    display: flex;
+    gap: 10px;
+}
+.f-icon a{
+    color: white;
+    font-size: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: black;
+    border: 1px solid white;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.else{
+    width: 100%;
+    height: 20vh;
+    background-color: black;
+    padding-top: 30px;
+}
+.stra{
+    width: 90%;
+    color: white;
+    border: 1px solid;
+    margin-left: 50px;
+}
+.last{
+    width: 100%;
+    height: 20vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 400;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+.last-ul a{
+    font-size: 12px;
+    font-weight: 400;
+    color: #fff;
+    text-decoration: none;
+    padding-right: 10px;
+}
+.last div{
+    display: flex;
+    flex-direction: column;
+}
+.last div a{
+    color: white;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+.last div a:hover{
+    color: green;
+}

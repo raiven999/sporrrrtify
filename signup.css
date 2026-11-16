@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.spotify{
+    /* margin-top: 60px; */
+    /* max-width: 400px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* line-height: 30px; */
+    color: white;
+    background-color: black;
+    width: 100%;
+    height: 140vh;
+}
+h1{
+    font-size: 48px;
+    font-weight: 600;
+    max-width: 300px;
+    text-align: center;
+}
+.phno{
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 25px;
+    margin-right: 270px;
+    margin-bottom: 5px;
+}
+select{
+    width: 100px;
+    height: 40px;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 15px;
+    background-color: black;
+    color: white;
+}
+input{
+    width: 270px;
+    height: 40px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+}
+.cont{
+    width: 370px;
+    height: 40px;
+    background-color: green;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    padding-top: 10px;
+}
+.sign{
+    display: flex;
+    flex-direction: column;
+}
+.sign a{
+    width: 370px;
+    height: 40px;
+    color: white;
+    border: 1px solid white;
+    border-radius: 15px;
+    margin-top: 25px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding-top: 10px;
+}
+.sign a img{
+    width: 30px;
+    height: 20px;
+    color: white;
+}
+.alr{
+    margin-top: 45px;
+    display: flex;
+    flex-direction: column;
+}
+.alr span{
+    font-size: 15px;
+    font-weight: 400;
+}
+.alr a{
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 15px;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+p{
+    width: 400px;
+    margin-top: 45px;
+    text-align: center;
+}
+p a{
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    font-weight: 400;
+}
+.logo img{
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    border-radius: 50%;
+}

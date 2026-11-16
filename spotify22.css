@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+header{
+    width: 100%;
+    height: 10vh;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+    align-items: center;
+}
+.h-left{
+    display: flex;
+    gap: 20px;
+}
+.h-left input{
+    width: 400px;
+    height: 40px;
+    border-radius: 20px;
+}
+.fircon{
+    width: 50px;
+    height: 40px;
+}
+.h-right{
+    display: flex;
+    gap: 20px;
+}
+.hh-left{
+    display: flex;
+    gap: 10px;
+}
+.hh-right{
+    display: flex;
+    gap: 10px;
+}
+header img{
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    border-radius: 50px;
+}
+
+
+main{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+.left{
+    width: 20%;
+    height: 100vh;
+    background-color: blue;
+}
+.middle{
+    width: 60%;
+    height: 100vh;
+    background-color: aqua;
+}
+.top-middle{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 20px;
+}
+.href1{
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: underline;
+}
+.music-row1{
+    display: flex;
+    gap: 7px;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+.music-row1 img{
+    width: 150px;
+    height: 150px;
+}
+.right{
+    width: 20%;
+    height: 100vh;
+    background-color: black;
+    text-align: center;
+    padding-top: 180px;
+}
+.rsp1{
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+}
+.rsp2{
+    font-size: 14px;
+    font-weight: 700;
+    width: 120px;
+    height: 40px;
+    background-color: green;
+    color: black;
+}

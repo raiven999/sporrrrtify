@@ -1,0 +1,228 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    height: 14vh;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 35px;
+    padding-right: 45px;
+}
+header img{
+    width: 120px;
+    height: 80px;
+}
+.h-right{
+    display: flex;
+    gap: 15px;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+}
+.drop:hover{
+    color: green;
+}
+.one a:hover{
+    color: green;
+}
+.one a{
+    color: white;
+    text-decoration: none;
+}
+.drop{
+    position: relative;
+}
+.dd{
+    position: absolute;
+    top: 90px;
+    width: 22vw;
+    height: 45vh;
+    background-color: darkslategray;
+    /* visibility: hidden; */
+    /* opacity: 0.0; */
+    display: none;
+}
+.drop:hover .dd{
+    /* visibility: visible; */
+    opacity: 1.0;
+    background-color: black;
+    display: block;
+}
+.dd a{
+    color: white;
+    text-decoration: none;
+    line-height: 1.5;
+}
+.dd a span{
+    font-size: 24px;
+    font-weight: 700;
+}
+.dd a p{
+    font-size: 14px;
+    font-weight: 400;
+}
+.sect1{
+    background-image: url(images/imgi_18_mobile_download_banner.jpg);
+    width: 100%;
+    height: 80vh;
+    text-align: center;
+    padding-top: 160px;
+}
+.sect1 span{
+    color: white;
+    font-size: 46px;
+    font-weight: 700;
+}
+.sect1 p{
+    color: white;
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.sect1 img{
+    width: 490px;
+    height: 95px;
+}
+.sect1 a{
+    color: RGB(158, 158, 255);
+    font-size: 16px;
+    font-weight: 400;
+}
+.sect2{
+    width: 100%;
+    height: 40vh;
+    background-color: white;
+    text-align: center;
+    padding-top: 70px;
+}
+.sect2 h3{
+    font-size: 32px;
+    font-weight: 700;
+}
+.sect2 p{
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 15px;
+}
+.img3{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 13px;
+}
+.img3 img{
+    width: 120px;
+    height: 50px;
+}
+.sect3{
+    width: 100%;
+    height: 60vh;
+    background: url(images/imgi_19_platform_cherries.jpg);
+    color: white;
+    text-align: center;
+    padding-top: 260px;
+}
+.sp1{
+    font-size: 32px;
+    font-weight: 700;
+}
+ul{
+    font-size: 16px;
+    font-weight: 400;
+    padding: 30px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+ul a{
+    text-decoration: none;
+    color: white;
+}
+ul span:hover{
+    color: green;
+}
+ul a:hover{
+    color: green;
+}
+
+footer{
+    width: 100%;
+    height: 60vh;
+    background-color: black;
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-around;
+    color: white;
+    padding-top: 60px;
+}
+.f-logo{
+    width: 120px;
+    height: 80px;
+}
+.f-cont{
+    display: flex;
+    gap: 45px;
+    line-height: 2;
+}
+li{
+    list-style: none;
+}
+.f-cont a{
+    color: white;
+    text-decoration: none;
+}
+.f-cont a li:hover{
+    color: green;
+}
+.f-icon{
+    display: flex;
+    gap: 10px;
+}
+.f-icon a{
+    color: white;
+    font-size: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: black;
+    border: 1px solid white;
+    text-align: center;
+    padding-top: 10px;
+}
+.last{
+    width: 100%;
+    height: 20vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 400;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+.last-ul a{
+    font-size: 12px;
+    font-weight: 400;
+}
+.last div{
+    display: flex;
+    flex-direction: column;
+}
+.last div a{
+    color: white;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+.last div a:hover{
+    color: green;
+}

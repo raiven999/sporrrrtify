@@ -358,6 +358,7 @@ button{
 .footer{
     display:flex;
     gap:50px;
+    justify-content: space-evenly;
     flex-wrap:wrap;
     padding:30px 0;
     border-top:1px solid #222
@@ -369,7 +370,8 @@ button{
 .footer p{
     color:#a7a7a7;
     font-size:14px;
-    margin-bottom:10px
+    margin-bottom:10px;
+    cursor: pointer;
 }
 .copy{
     color:#a7a7a7;
